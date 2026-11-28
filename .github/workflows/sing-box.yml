@@ -96,7 +96,7 @@ jobs:
             | head -1 | cut -d':' -f2 | tr -d ' "') >> $GITHUB_OUTPUT
 
       - name: Setup Go
-        uses: actions/setup-go@v6
+        uses: actions/setup-go@v7
         with:
           go-version: ${{ steps.version.outputs.go_version }}
 
