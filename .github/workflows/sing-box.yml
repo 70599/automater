@@ -209,7 +209,7 @@ jobs:
                 echo 'config OK!'
                 mv -f /opt/sing-box/sing-box /opt/sing-box/sing-box.bkup
                 mv -f /opt/sing-box/sing-box.new /opt/sing-box/sing-box
-                pgrep sing-box || exit 0
+                service sing-box status || exit 0
                 echo 'restarting sing-box ...'
                 service sing-box restart
               else
